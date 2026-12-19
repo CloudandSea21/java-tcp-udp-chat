@@ -1,0 +1,23 @@
+# Compiled Java class files
+*.class
+
+# Java log / crash files
+hs_err_pid*
+replay_pid*
+
+# Packaged files
+*.jar
+*.war
+*.ear
+
+# IDE folders
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# OS junk
+Thumbs.db
+.DS_Store
